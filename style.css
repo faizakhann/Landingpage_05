@@ -1,0 +1,301 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+    overflow-x: hidden;
+}
+
+#main {
+    width: 100%;
+    height: 100%;
+
+}
+
+#top {
+    width: 100%;
+    height: 50%;
+    background-image: url("https://images.unsplash.com/photo-1614155431989-0dbdcaf76117?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+    background-size: cover;
+    /* image cut nahi hogi */
+    background-position: 50% 70%;
+}
+
+#overlay {
+    position: relative;
+    display: flex;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(255, 228, 196, 0.329);
+}
+
+#text {
+    align-items: baseline;
+    position: absolute;
+    width: 100%;
+    padding: 5px;
+    top: 30%;
+    left: 2%;
+
+    transform: translate(0, -30%);
+}
+
+#text h3 {
+    font-family: "Alex Brush", cursive;
+    font-weight: 600;
+
+    color: #000;
+    font-size: 65px;
+
+}
+
+#link {
+    gap: 40px;
+    position: absolute;
+    left: 40%;
+    top: 1.8%;
+    display: flex;
+    width: 55%;
+    justify-content: space-between;
+    padding: 20px;
+    color: #000;
+}
+
+#link p {
+    align-items: flex-start;
+    font-size: 18px;
+    font-weight: 300;
+    text-align: justify;
+    font-family: "Montserrat Alternates", sans-serif;
+}
+
+#link i {
+    font-family: "Montserrat Alternates", sans-serif;
+    font-size: 22px;
+    margin-top: 4%;
+}
+
+#bottom {
+    display: flex;
+    width: 100%;
+    height: 50%;
+
+}
+
+
+#bone {
+    width: 25%;
+    height: 100%;
+    background-image: url("https://plus.unsplash.com/premium_photo-1670692695578-319f28b97ac1?q=80&w=1372&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+    background-size: cover;
+    background-position: 55% 70%;
+}
+
+
+#btwo {
+    width: 25%;
+    height: 100%;
+    background-image: url("https://plus.unsplash.com/premium_photo-1664472607092-2f28b4b14b55?q=80&w=1480&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+    background-size: cover;
+    background-position: center;
+
+}
+
+#bthree {
+    width: 20%;
+    height: 100%;
+}
+
+#btop {
+    height: 50%;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+
+    background-image: url("https://plus.unsplash.com/premium_photo-1673716789158-313bad20e16f?q=80&w=1374&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+}
+
+
+#bbottom {
+    height: 50%;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+
+    background-image: url("https://plus.unsplash.com/premium_photo-1661589574781-d8c673a5189b?q=80&w=1374&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+}
+
+
+#bfour {
+    width: 30%;
+    height: auto;
+    background-size: cover;
+    background-position: center;
+    background-image: url("https://plus.unsplash.com/premium_photo-1672710471968-0498b8676c3f?q=80&w=1530&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+}
+
+#over {
+    width: 100%;
+    height: 100%;
+
+    padding: 30px;
+    background-color: rgba(255, 166, 0, 0.603);
+}
+
+
+
+#notf {
+    display: flex;
+    align-items: center;
+    /* circle aur text align */
+    gap: 20px;
+    /* circle aur text ke beech gap */
+    margin-bottom: 21px;
+    justify-content: space-between;
+}
+
+#notf .circle {
+    flex-shrink: 0;
+    width: 40px;
+    height: 40px;
+    background-color: orangered;
+    border-radius: 50%;
+}
+
+#notf p {
+    flex: 1;
+    width: 80%;
+    color: #000;
+    text-align: justify;
+    font-size: 14px;
+    font-weight: 500;
+    text-align: justify;
+    font-family: "Montserrat Alternates", sans-serif;
+}
+
+
+/* responsive */
+
+
+/* ------------------------- */
+/* 📱 Responsive CSS starts */
+/* ------------------------- */
+
+/* Tablet (<= 1024px) */
+@media (max-width: 1024px) {
+    #text h3 {
+        font-size: 40px;
+        /* text chota kiya */
+    }
+/* 
+    #link {
+        flex-wrap: wrap;                            
+        
+        gap: 25px;
+        width: 90%;
+        left: 5%;
+        top: auto;
+        position: relative;
+        
+         align-items: flex-start;
+    } */
+     
+    #link {
+        flex-direction: column;
+        /* align-items: flex-start; */
+        gap: 15px;
+        width: 100%;
+        position: relative;
+        left: 0;
+        top: 0;
+        padding: 10px;
+        text-align: center;
+    }
+
+    #bottom {
+        flex-wrap: wrap;
+        /* neeche wali images wrap ho jayein */
+        height: auto;
+    }
+
+    #bone,
+    #btwo,
+    #bthree,
+    #bfour {
+        width: 50%;
+        /* 2-2 images per row */
+        height: 341px;
+        /* fixed height */
+    }
+}
+
+/* Mobile (<= 768px) */
+@media (max-width: 768px) {
+    #text h3 {
+        font-size: 28px;
+        /* aur chhota heading */
+        text-align: center;
+    }
+
+    #link {
+        flex-direction: column;
+        /* align-items: flex-start; */
+        gap: 25px;
+        width: 100%;
+        position: relative;
+        left: 0;
+        top: 0;
+        padding: 10px;
+        text-align: center;
+    }
+
+    #link p {
+        font-size: 14px;
+        align-items: flex-start;
+    }
+
+    #bottom {
+        flex-direction: column;
+        /* ek ek block neeche */
+        height: auto;
+    }
+
+    #bone,
+    #btwo,
+    #bthree,
+    #bfour {
+        width: 100%;
+        /* full width */
+        height: 450px;
+    }
+
+    #notf {
+        flex-direction: column;
+        /* testimonial vertical */
+        align-items: center;
+        gap: 10px;
+    }
+
+    #notf .circle {
+        margin-bottom: 10px;
+    }
+
+    #notf p {
+        width: 100%;
+        text-align: center;
+        font-size: 12px;
+    }
+
+    #over {
+        height: 100%;
+    }
+}
+
+/* ------------------------- */
+/* 📱 Responsive CSS ends */
+/* ------------------------- */
